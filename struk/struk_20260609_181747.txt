@@ -1,0 +1,26 @@
+
+====================================================
+                   STRUK PESANAN
+                 WARUNG BAHAGIA
+====================================================
+  Item                    Qty       Harga    Subtotal
+----------------------------------------------------
+  Nasi Goreng               1x  Rp 13.000  Rp 13.000
+  Air Mineral               1x  Rp 4.000  Rp 4.000
+  Soto Ayam                 2x  Rp 14.000  Rp 28.000
+  Jus Alpukat               2x  Rp 12.000  Rp 24.000
+----------------------------------------------------
+  Total Keseluruhan:                     Rp 69.000
+
+  *** SELAMAT! PROMO BERLAKU: Promo Hemat ***
+  Promo Hemat:                           -Rp 3.450
+  Total Setelah Diskon:                  Rp 65.550
+----------------------------------------------------
+  Pajak 10%:                             Rp 6.555
+  Biaya Pelayanan:                       Rp 20.000
+====================================================
+  GRAND TOTAL:                           Rp 92.105
+====================================================
+        Terima kasih telah berkunjung!
+====================================================
+
